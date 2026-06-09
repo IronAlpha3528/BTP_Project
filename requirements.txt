@@ -1,0 +1,13 @@
+# Core dependencies
+pydantic>=2.0.0
+
+# Optional: for .env file loading (has manual fallback if not installed)
+python-dotenv>=1.0.0
+
+# API server (only needed if running the REST API)
+fastapi>=0.100.0
+uvicorn>=0.20.0
+python-multipart>=0.0.6
+
+# Presentation generation (only needed for scripts/create_pptx.py)
+python-pptx>=0.6.21
